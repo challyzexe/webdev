@@ -1,0 +1,95 @@
+body {
+    color: #5b0612;
+    background-color: #f9f0e6;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+
+h1 {
+    background-color: #5b0612;
+    color: #f9f0e6;
+    padding: 5px;
+}
+
+p {
+    color: black;
+}
+
+nav a {
+    background-color: #5b0612;
+    padding: 5px;
+    color: #ffffff;
+}
+
+.mecard {
+    display: block;
+    border: solid;
+    width: fit-content;
+    padding: 4px;
+    margin: 0px; 
+    background-color: #5b0612;
+    color: #f9f0e6;
+
+}
+
+.homelayout {
+    display: grid;
+    grid-template-columns: 70% 30%;
+    gap: 10px;
+}
+.homelayout a {
+    font-style: italic;
+    font-size: larger;
+    background-color: #5b0612;
+    color: #ffffff;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.listss {
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+
+.cardlay {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 5px;
+}
+
+.sumcards {
+    display: block;
+    border: solid;
+    width: fit-content;
+    padding: 4px;
+    margin: 0px; 
+    border-radius: 10px;
+    box-shadow: 3px 3px black;
+}
+
+fieldset {
+    background-color: #5b0612;
+    border: thin dotted black;
+    border-radius: 15px;
+    color: #f9f0e6;
+}
+
+fieldset legend{
+    background-color: #f9f0e6;
+    padding: 5px;
+    border-radius: 10px;
+    border: #5b0612 solid;
+    color: #5b0612;
+    
+}
+
+.formrow {
+    margin: 10px 0;
+    display: flex;
+    gap: 10px;
+}
+
+.formrow label {
+    width: 150px;
+    text-align: right;
+}
