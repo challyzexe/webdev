@@ -32,11 +32,19 @@ nav a {
 
 }
 
+.mecard img {
+    max-width: 100%;
+    height: auto;
+}
+
 .homelayout {
     display: grid;
-    grid-template-columns: 70% 30%;
+    grid-template-columns: 7fr 3fr;
     gap: 10px;
+    margin-top: 30px;
+    align-items: start;
 }
+
 .homelayout a {
     font-style: italic;
     font-size: larger;
@@ -92,4 +100,54 @@ fieldset legend{
 .formrow label {
     width: 150px;
     text-align: right;
+}
+
+#stats {
+    border: 1px solid #5b0612;
+    border-collapse: separate;
+    border-spacing: 10px;
+
+}
+
+#stats th {
+    border: 1px solid #5b0612;
+    padding: 10px;
+    background-color: #5b0612;
+    color: white;
+}
+
+#stats td {
+    text-align: center;
+    border: 1px solid;
+    padding: 5px;
+    
+}
+
+#stats tr:nth-child(even) {
+    background-color: #a4767c;
+    color: white;
+    
+}
+
+@media ONLY screen AND (max-width: 680px){
+
+    main {
+        flex-direction: column-reverse;
+    }
+    
+    .mecard {
+        width: 100%;
+    }
+
+    main {
+        width: 100%;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin-bottom: 5px;
+    }
 }
