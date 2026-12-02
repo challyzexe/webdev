@@ -42,6 +42,10 @@ nav a:hover {
 
 }
 
+.mecard p {
+    color: #f9f0e6;
+}
+
 .mecard img {
     max-width: 100%;
     height: auto;
@@ -116,7 +120,7 @@ fieldset legend{
     border: 1px solid #5b0612;
     border-collapse: separate;
     border-spacing: 10px;
-   
+    
 
 }
 
@@ -140,6 +144,16 @@ fieldset legend{
     
 }
 
+#rn {
+    border: solid #5b0612;
+    color: #5b0612;
+    font-weight: bolder;
+    font-size: larger;
+    background-color: #f9f0e6;
+    border-radius: 5px;
+
+}
+
 @media ONLY screen AND (max-width: 680px){
 
     main {
@@ -150,6 +164,11 @@ fieldset legend{
         width: 100%;
     }
     .cardlay {
+        flex-direction: column;
+    }
+
+    .homelayout {
+        display: flex;
         flex-direction: column;
     }
 
@@ -167,5 +186,8 @@ fieldset legend{
         margin-bottom: 5px;
         padding: 10px;
         font-size: larger;
+    }
+    .scrollin {
+        overflow-x: auto;
     }
 }
