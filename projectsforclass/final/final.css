@@ -21,6 +21,16 @@ nav a {
     color: #ffffff;
 }
 
+nav a:hover {
+    border: solid #5b0612;
+    color: #5b0612;
+    font-weight: bolder;
+    font-size: larger;
+    background-color: #f9f0e6;
+    border-radius: 5px;
+
+}
+
 .mecard {
     display: block;
     border: solid;
@@ -60,9 +70,9 @@ nav a {
 }
 
 .cardlay {
-    display: grid;
+    display: flex;
     grid-template-columns: 1fr 1fr 1fr;
-    gap: 5px;
+    justify-content: space-evenly;
 }
 
 .sumcards {
@@ -106,6 +116,7 @@ fieldset legend{
     border: 1px solid #5b0612;
     border-collapse: separate;
     border-spacing: 10px;
+   
 
 }
 
@@ -132,11 +143,14 @@ fieldset legend{
 @media ONLY screen AND (max-width: 680px){
 
     main {
-        flex-direction: column-reverse;
+        flex-direction: column;
     }
     
     .mecard {
         width: 100%;
+    }
+    .cardlay {
+        flex-direction: column;
     }
 
     main {
@@ -144,10 +158,14 @@ fieldset legend{
     }
 
     nav {
+        display: flex;
         flex-direction: column;
+        padding: 10px;
     }
 
     nav a {
         margin-bottom: 5px;
+        padding: 10px;
+        font-size: larger;
     }
 }
