@@ -190,4 +190,7 @@ fieldset legend{
     .scrollin {
         overflow-x: auto;
     }
+    img {
+        width: 100%;
+    }
 }
