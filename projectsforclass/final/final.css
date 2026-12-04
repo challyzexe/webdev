@@ -169,9 +169,12 @@ fieldset legend{
     }
 
     .homelayout {
-        display: flex;
-        flex-direction: column;
+        grid-template-columns: 1fr;
     }
+    .homelayout div {
+        grid-template-columns: 1fr;
+    }
+    
 
     main {
         width: 100%;
