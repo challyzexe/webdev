@@ -3,6 +3,7 @@ body {
     background-color: #f9f0e6;
     font-family: 'Courier New', Courier, monospace;
     text-align: center;
+    
 }
 
 h1 {
@@ -59,7 +60,7 @@ nav a:hover {
     align-items: start;
 }
 
-.homelayout a {
+#port {
     font-style: italic;
     font-size: larger;
     background-color: #5b0612;
@@ -121,7 +122,7 @@ fieldset legend{
     border: 1px solid #5b0612;
     border-collapse: separate;
     border-spacing: 10px;
-    
+    width: 100%;
 
 }
 
@@ -174,7 +175,9 @@ fieldset legend{
     .homelayout div {
         grid-template-columns: 1fr;
     }
-    
+    .sumcards {
+        width: 100%;
+    }
 
     main {
         width: 100%;
